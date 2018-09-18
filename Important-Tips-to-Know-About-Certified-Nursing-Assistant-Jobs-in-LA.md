@@ -1,6 +1,6 @@
 # Introduction
 
-Many families need caregivers and certified nursing assistants to help members who can be having some challenges in doing various tasks. Many people are hiring assistants to live with their old parents. This can be in part-time or permanent basis. It is advisable to know why you require a caregiver in your home. Before hiring one, you need to give details of the roles that they will be performing. This makes work easy for you as well as the caregiver. In Los Angeles, there are many certified nursing assistant jobs for qualified and experienced persons. The jobs are well paying. Below is a detailed discussion of the important tips that you need to know before hiring a CNA in LA.
+Many families need caregivers and certified nursing assistants to help members who can be having some challenges in doing various tasks. Many people are hiring assistants to live with their old parents. This can be in part-time or permanent basis. It is advisable to know why you require a caregiver in your home. Before hiring one, you need to give details of the roles that they will be performing. This makes work easy for you as well as the caregiver. In Los Angeles, there are many certified [nursing assistant jobs](https://caregiverjobs.us/) for qualified and experienced persons. The jobs are well paying. Below is a detailed discussion of the important tips that you need to know before hiring a CNA in LA.
 
 # Know the qualities of a good CNA
 
